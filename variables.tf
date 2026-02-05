@@ -15,7 +15,7 @@ variable "localstack_endpoint" {
 variable "cluster_name" {
   description = "Name of the EKS cluster"
   type        = string
-  default     = "day20-eks"
+  default     = "eks-cluster"
 }
 
 variable "kubernetes_version" {
